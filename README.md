@@ -20,6 +20,12 @@ An interactive workspace configurator exploring drag-and-drop interactions, reus
 `Next.js` · `TypeScript` · `Zustand` · `Vitest`  
 [Live demo](https://workspace-builder.iqbaldwir.my.id/)
 
+## Development radar
+
+![Development radar showing build, use and explore focus areas](assets/development-radar.svg)
+
+The rings describe my development focus, not skill ratings.
+
 ## Technologies I enjoy working with
 
 | Area | Tools |
