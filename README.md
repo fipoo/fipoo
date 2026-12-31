@@ -32,7 +32,7 @@ The rings describe my development focus, not skill ratings.
 | :--- | :--- |
 | Frontend | TypeScript, JavaScript, React, Next.js, Vue, Nuxt, Angular |
 | Backend | Java, Spring Boot, Node.js, Python |
-| Data & APIs | PostgreSQL, MySQL, GraphQL, REST |
+| Data & APIs | SQL (PostgreSQL, MySQL), REST; exploring GraphQL |
 | Engineering | Git, Docker, Linux, Vitest, Playwright |
 
 ## Current interests
